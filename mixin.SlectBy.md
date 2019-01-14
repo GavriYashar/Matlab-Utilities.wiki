@@ -39,7 +39,7 @@ for i = 1:numel(mc)
     mc(i) = MyClass();
 end
 
-mcSel = mc.selectByRegexpi("getProp1", "BX");
+[mcSel, idx] = mc.selectByRegexpi("getProp1", "BX");
 
 mcSel(1) = 
   MyClass with properties:
@@ -55,4 +55,10 @@ mcSel(3) =
   MyClass with properties:
     prop1: "UMTZVTDLQMCGWBX"
     prop2: 1
+
+find(idx)
+ans =
+     1
+    38
+    89
 ```
