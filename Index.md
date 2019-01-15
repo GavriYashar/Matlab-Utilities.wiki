@@ -1,5 +1,6 @@
 * Root-Folder
   * [[iif]] - [src](https://github.com/GavriYashar/MLUtilities/blob/master/iif.m)
+  * [[StringCustomDisplay]] - [src](https://github.com/GavriYashar/Matlab-Utilities/blob/master/StringCustomDisplay.m)
   * +mixin
     * [[mixin.SlectBy]] - [src](https://github.com/GavriYashar/MLUtilities/blob/master/%2Bmixin/SelectBy.m)
   * +util
