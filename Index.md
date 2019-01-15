@@ -7,3 +7,4 @@
     * [[util.Error]] - [src](https://github.com/GavriYashar/MLUtilities/blob/master/%2Butil/Error.m)
     * [[util.Object]] - [src](https://github.com/GavriYashar/MLUtilities/blob/master/%2Butil/Object.m)
     * [[util.regexStr]] - [src](https://github.com/GavriYashar/MLUtilities/blob/master/%2Butil/regexStr.m)
+    * [[util.String]] - [src](https://github.com/GavriYashar/Matlab-Utilities/blob/master/%2Butil/String.m)
