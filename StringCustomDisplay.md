@@ -46,3 +46,5 @@ mc =
 (2,3) ⇥  MyClass[prop1="ZPCHKWBCFRURMPI"]
   Methods, Events, Superclasses, show-details, edit-Class
 ```
+
+![StringCustomDisplay Output Example](https://github.com/GavriYashar/Matlab-Utilities/blob/master/resources/StringCustomDisplay.gif)
