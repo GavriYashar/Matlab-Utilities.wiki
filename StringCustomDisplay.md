@@ -44,7 +44,15 @@ mc =
 (2,2) ⇥  MyClass[prop1="QPEXRKOLCHEFHLC"]
 (1,3) ⇥  MyClass[prop1="YZNNJYKDVLHLDEZ"]
 (2,3) ⇥  MyClass[prop1="ZPCHKWBCFRURMPI"]
-  Methods, Events, Superclasses, show-details, edit-Class
+  Methods, Events, Superclasses, show-details, edit-Class, documentation
+
+% Superclass List
+  MyClass:
+(1,1) ⇥  MyClass[prop1="ELYVZSBXZSUULSF"]
+Superclasses for class classString:
+    "handle                      edit-Class  documentation"
+    "StringCustomDisplay         edit-Class  documentation"
+    "matlab.mixin.CustomDisplay  edit-Class  documentation"
 ```
 
 ![StringCustomDisplay Output Example](https://github.com/GavriYashar/Matlab-Utilities/blob/master/resources/StringCustomDisplay.gif)
